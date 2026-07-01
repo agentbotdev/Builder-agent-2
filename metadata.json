@@ -1,0 +1,9 @@
+{
+  "name": "AgentBot Builder",
+  "description": "A comprehensive platform to build, validate, and deploy custom AI agents through a structured 4-phase process integration with n8n and Supabase.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
